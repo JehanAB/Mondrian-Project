@@ -8,7 +8,7 @@ Inspired by the geometric styles of Piet Mondrian, uses clean layouts, bold colo
 ## 🎥 Demo
 
 <p align="center">
-  <img src="goal.png" alt="Demo of Mondrian Project Website" width="500"/>
+  <img src="Mondrian-Project/goal.png" alt="Demo of Mondrian Project Website" width="500"/>
 </p>
 
 ---
